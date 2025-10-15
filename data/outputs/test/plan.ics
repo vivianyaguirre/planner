@@ -1,0 +1,149 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Planner.AI//EN
+X-WR-CALNAME:Planner.AI — test
+BEGIN:VEVENT
+UID:aeda6b56-a258-4902-96a2-2f2115d5d6fc
+DTSTAMP:20251015T193615Z
+DTSTART:20251015T100000
+DTEND:20251015T113600
+SUMMARY:[1.6h] Clarify Project Requirements & Topic
+DESCRIPTION:The project brief was unreadable, so the very first step is to understand what the 'test' project actually entails, including its specific topic, objectives, and deliverables.
+END:VEVENT
+BEGIN:VEVENT
+UID:044136e9-7670-4f61-8c11-8e6c4e315dff
+DTSTAMP:20251015T193615Z
+DTSTART:20251016T100000
+DTEND:20251016T102400
+SUMMARY:[0.4h] Clarify Project Requirements & Topic
+DESCRIPTION:The project brief was unreadable, so the very first step is to understand what the 'test' project actually entails, including its specific topic, objectives, and deliverables.
+END:VEVENT
+BEGIN:VEVENT
+UID:62bf4416-bdb6-4d17-8856-d25ff09f74d0
+DTSTAMP:20251015T193615Z
+DTSTART:20251016T100000
+DTEND:20251016T113600
+SUMMARY:[1.6h] Define Project Scope & Initial Goals
+DESCRIPTION:Once the requirements are understood, narrow down what will and won't be covered by the project to manage workload effectively and set clear targets.
+END:VEVENT
+BEGIN:VEVENT
+UID:e50eb4bb-6312-407e-92a6-8d296947e742
+DTSTAMP:20251015T193615Z
+DTSTART:20251017T100000
+DTEND:20251017T102400
+SUMMARY:[0.4h] Define Project Scope & Initial Goals
+DESCRIPTION:Once the requirements are understood, narrow down what will and won't be covered by the project to manage workload effectively and set clear targets.
+END:VEVENT
+BEGIN:VEVENT
+UID:b3e63d0f-8698-4d49-a8cb-21087daced7c
+DTSTAMP:20251015T193615Z
+DTSTART:20251017T100000
+DTEND:20251017T113600
+SUMMARY:[1.6h] Outline Key Deliverables & Milestones
+DESCRIPTION:Break down the main project output (e.g., report sections, prototype features) into smaller, manageable parts and set internal deadlines.
+END:VEVENT
+BEGIN:VEVENT
+UID:5fbe1385-6c9f-49e6-a6d2-b75ceeb20d4e
+DTSTAMP:20251015T193615Z
+DTSTART:20251020T100000
+DTEND:20251020T112400
+SUMMARY:[1.4h] Outline Key Deliverables & Milestones
+DESCRIPTION:Break down the main project output (e.g., report sections, prototype features) into smaller, manageable parts and set internal deadlines.
+END:VEVENT
+BEGIN:VEVENT
+UID:21637c6e-e988-4440-9cd5-1985d3395b30
+DTSTAMP:20251015T193615Z
+DTSTART:20251020T100000
+DTEND:20251020T113600
+SUMMARY:[1.6h] Conduct Initial Research (collect 3-5 sources)
+DESCRIPTION:Gather foundational information, data, or inspiration needed to start working on the project's content or design.
+END:VEVENT
+BEGIN:VEVENT
+UID:0a7d1743-a8fb-4e66-ac59-e3bf4f1a56e0
+DTSTAMP:20251015T193615Z
+DTSTART:20251021T100000
+DTEND:20251021T113600
+SUMMARY:[1.6h] Conduct Initial Research (collect 3-5 sources)
+DESCRIPTION:Gather foundational information, data, or inspiration needed to start working on the project's content or design.
+END:VEVENT
+BEGIN:VEVENT
+UID:0d7c3023-a7a1-4ef4-86fb-b30fe0db0fab
+DTSTAMP:20251015T193615Z
+DTSTART:20251022T100000
+DTEND:20251022T104800
+SUMMARY:[0.8h] Conduct Initial Research (collect 3-5 sources)
+DESCRIPTION:Gather foundational information, data, or inspiration needed to start working on the project's content or design.
+END:VEVENT
+BEGIN:VEVENT
+UID:40f0e0e1-1f49-44a2-90cb-e5929d4bba04
+DTSTAMP:20251015T193615Z
+DTSTART:20251022T100000
+DTEND:20251022T113600
+SUMMARY:[1.6h] Synthesize Research & Structure Main Arguments/Features
+DESCRIPTION:Process the collected information, identify key insights, and decide how they will be incorporated into the project's structure or functionality.
+END:VEVENT
+BEGIN:VEVENT
+UID:a507e52b-6566-467e-a118-e35e3f8e9abf
+DTSTAMP:20251015T193615Z
+DTSTART:20251023T100000
+DTEND:20251023T113600
+SUMMARY:[1.6h] Synthesize Research & Structure Main Arguments/Features
+DESCRIPTION:Process the collected information, identify key insights, and decide how they will be incorporated into the project's structure or functionality.
+END:VEVENT
+BEGIN:VEVENT
+UID:d3b623dd-72b6-46f5-a9b7-23bef662d95f
+DTSTAMP:20251015T193615Z
+DTSTART:20251024T100000
+DTEND:20251024T104800
+SUMMARY:[0.8h] Synthesize Research & Structure Main Arguments/Features
+DESCRIPTION:Process the collected information, identify key insights, and decide how they will be incorporated into the project's structure or functionality.
+END:VEVENT
+BEGIN:VEVENT
+UID:5c1c4a15-bfe9-4b5d-b525-01949389411b
+DTSTAMP:20251015T193615Z
+DTSTART:20251024T100000
+DTEND:20251024T113600
+SUMMARY:[1.6h] Draft Core Section 1 (e.g., Introduction/Problem Statement)
+DESCRIPTION:Begin writing the first major part of a report or developing the first key feature of a prototype based on the research and structure.
+END:VEVENT
+BEGIN:VEVENT
+UID:062bc641-667f-42e9-bcd7-f174707ca0a9
+DTSTAMP:20251015T193615Z
+DTSTART:20251027T100000
+DTEND:20251027T113600
+SUMMARY:[1.6h] Draft Core Section 1 (e.g., Introduction/Problem Statement)
+DESCRIPTION:Begin writing the first major part of a report or developing the first key feature of a prototype based on the research and structure.
+END:VEVENT
+BEGIN:VEVENT
+UID:ee24e68e-0445-4262-80b4-bd5f7b031e4a
+DTSTAMP:20251015T193615Z
+DTSTART:20251028T100000
+DTEND:20251028T113600
+SUMMARY:[1.6h] Draft Core Section 1 (e.g., Introduction/Problem Statement)
+DESCRIPTION:Begin writing the first major part of a report or developing the first key feature of a prototype based on the research and structure.
+END:VEVENT
+BEGIN:VEVENT
+UID:6d50d1ad-0f80-412c-9389-36f35eda424d
+DTSTAMP:20251015T193615Z
+DTSTART:20251029T100000
+DTEND:20251029T101200
+SUMMARY:[0.2h] Draft Core Section 1 (e.g., Introduction/Problem Statement)
+DESCRIPTION:Begin writing the first major part of a report or developing the first key feature of a prototype based on the research and structure.
+END:VEVENT
+BEGIN:VEVENT
+UID:af9431fa-60d3-44cf-8e73-047176e41ed4
+DTSTAMP:20251015T193615Z
+DTSTART:20251029T100000
+DTEND:20251029T113600
+SUMMARY:[1.6h] Draft Core Section 2 (e.g., Methods/Solution Design)
+DESCRIPTION:Continue developing the project by tackling the next significant component or section.
+END:VEVENT
+BEGIN:VEVENT
+UID:ed00a5a7-5ecc-423e-b64e-89ca07ec94dd
+DTSTAMP:20251015T193615Z
+DTSTART:20251029T100000
+DTEND:20251029T113600
+SUMMARY:[1.6h] Self-Review & Identify Gaps
+DESCRIPTION:Review the completed sections to ensure consistency, clarity, and completeness, and identify any areas that need further work or additional content.
+END:VEVENT
+END:VCALENDAR
